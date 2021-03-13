@@ -1,6 +1,30 @@
 
 ## Implemented endpoints
 
+- [Implemented endpoints](#implemented-endpoints)
+  - [Helix](#helix)
+    - [Moderation](#moderation)
+    - [Channels](#channels)
+    - [Analytics](#analytics)
+    - [Bits](#bits)
+    - [Extensions](#extensions)
+    - [Channel Points](#channel-points)
+    - [Clips](#clips)
+    - [Entitlements](#entitlements)
+    - [EventSub](#eventsub)
+    - [Games](#games)
+    - [Search](#search)
+    - [Streams](#streams)
+    - [Subscriptions](#subscriptions)
+    - [Tags](#tags)
+    - [Users](#users)
+    - [Videos](#videos)
+    - [Webhooks](#webhooks)
+    - [Hypetrain](#hypetrain)
+  - [TMI](#tmi)
+  - [PubSub](#pubsub)
+  - [Webhooks](#webhooks-1)
+
 ### Helix
 
 #### Moderation
